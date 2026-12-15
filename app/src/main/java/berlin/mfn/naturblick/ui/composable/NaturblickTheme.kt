@@ -96,10 +96,21 @@ data class NaturblickTypography(
 )
 
 object NaturblickTheme {
-    private val Lato = Font(R.font.lato)
-    private val LatoBlack = Font(R.font.lato_black, weight = FontWeight.Black)
-    private val LatoItalic = Font(R.font.lato_italic, style = FontStyle.Italic)
-    val FamilyLato = FontFamily(Lato, LatoBlack, LatoItalic)
+    private val FiraGo = Font(R.font.firago)
+    private val FiraGoBold = Font(R.font.firago_bold, weight = FontWeight.Bold)
+    private val FiraGoItalic = Font(R.font.firago_italic, style = FontStyle.Italic)
+    private val FiraGoMedium = Font(R.font.firago_medium, weight = FontWeight.Medium)
+    private val FiraGoMediumItalic =
+        Font(R.font.firago_mediumitalic, weight = FontWeight.Medium, style = FontStyle.Italic)
+    private val FiraGoExtraBold = Font(R.font.firago_extrabold, weight = FontWeight.ExtraBold)
+    val FamilyFiraGo = FontFamily(
+        FiraGo,
+        FiraGoItalic,
+        FiraGoMedium,
+        FiraGoMediumItalic,
+        FiraGoBold,
+        FiraGoExtraBold
+    )
 
     val colors: NaturblickColors
         @Composable
@@ -107,11 +118,11 @@ object NaturblickTheme {
         get() = LocalColors.current
 
     val typography = NaturblickTypography(
-        h2 = TextStyle(fontSize = 36.sp, lineHeight = 40.sp, fontWeight = FontWeight.Black),
-        h3 = TextStyle(fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.Black),
-        h4 = TextStyle(fontSize = 25.sp, lineHeight = 30.sp, fontWeight = FontWeight.Black),
-        h5 = TextStyle(fontSize = 22.sp, lineHeight = 22.sp, fontWeight = FontWeight.Black),
-        h6 = TextStyle(fontSize = 19.sp, lineHeight = 2.sp, fontWeight = FontWeight.Black),
+        h2 = TextStyle(fontSize = 36.sp, lineHeight = 40.sp, fontWeight = FontWeight.Bold),
+        h3 = TextStyle(fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.Bold),
+        h4 = TextStyle(fontSize = 25.sp, lineHeight = 30.sp, fontWeight = FontWeight.Bold),
+        h5 = TextStyle(fontSize = 22.sp, lineHeight = 22.sp, fontWeight = FontWeight.Bold),
+        h6 = TextStyle(fontSize = 19.sp, lineHeight = 2.sp, fontWeight = FontWeight.Bold),
         subtitle1 = TextStyle(
             fontSize = 19.sp,
             lineHeight = 22.sp,
@@ -277,7 +288,7 @@ fun NaturblickTheme(
                 onBackground = naturblickColors.onSecondaryMediumEmphasis,
             ),
             typography = Typography(
-                defaultFontFamily = NaturblickTheme.FamilyLato,
+                defaultFontFamily = NaturblickTheme.FamilyFiraGo,
                 h2 = NaturblickTheme.typography.h2,
                 h3 = NaturblickTheme.typography.h3,
                 h4 = NaturblickTheme.typography.h4,

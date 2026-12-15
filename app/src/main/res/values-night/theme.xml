@@ -65,7 +65,7 @@
         <item name="android:colorAccent">?attr/colorOnSecondarySignalLow</item>
         <item name="android:colorControlActivated">?attr/colorOnSecondarySignalLow</item>
 
-        <item name="fontFamily">@font/lato</item>
+        <item name="fontFamily">@font/firago</item>
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:textColor">@color/black</item>
