@@ -81,7 +81,7 @@
 
     <style name="TextAppearance.Naturblick.MenuItem" parent="TextAppearance.MaterialComponents.Subtitle2">
         <item name="android:textSize">17sp</item>
-        <item name="fontWeight">900</item>
+        <item name="fontWeight">700</item>
     </style>
 
     <style name="Theme.Naturblick.AppBarOverlay" parent="ThemeOverlay.MaterialComponents.ActionBar">
